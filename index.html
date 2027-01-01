@@ -9,11 +9,15 @@
 <ul><li><a href="index.html#about">About</a></li><li><a href="index.html#process">Process</a></li><li><a href="index.html#work">Work</a></li><li><a href="index.html#experience">Experience</a></li><li><a href="index.html#contact">Contact</a></li></ul>
 <a class="btn gold" href="index.html#contact" style="padding:9px 18px">Let's talk</a></div></nav>
 
-<header class="hero"><video class="bgv" autoplay muted loop playsinline preload="auto" poster="img/hero.jpg" aria-hidden="true"><source src="img/hero.mp4" type="video/mp4"></video><div class="wrap">
+<header class="hero"><video class="bgv" autoplay muted loop playsinline preload="auto" poster="img/hero.jpg" aria-hidden="true"><source src="img/hero.mp4" type="video/mp4"></video><div class="hx" id="hx" aria-hidden="true">
+<div class="hc hc-quiz" data-box="560,284,785,436"><div class="hq">Quick check</div><div class="ht">Who should you hear before you decide?</div><div class="ho" data-ok="0">Only the manager</div><div class="ho" data-ok="1">Everyone affected</div><div class="hf">✓ Correct</div></div>
+<div class="hc hc-vid" data-box="1478,200,1672,392"><div class="hv"><span class="pl"></span><span class="pa"></span></div><div class="hb"><i></i></div><div class="htime">0:00 / 0:12</div></div>
+<div class="hc hc-ch" data-box="1378,382,1602,540"><div class="hq">Your decision</div><div class="hbtns"><span data-k="a">Act now</span><span data-k="b">Check first</span></div><div class="hf">Path unlocked →</div></div>
+</div><div class="wrap">
 <div class="who">Youstena Youssef · Giza, Egypt</div>
 <div class="eyebrow">E-Learning Developer & Instructional Designer</div>
 <h1 class="disp">Stories that <em>teach.</em></h1>
-<p class="lead">I design and build learning experiences from the first idea to the final published course: analysis, script, storyboard, visuals, voice, development and LMS delivery. Every project here was built end-to-end by me.</p>
+<p class="lead">I design and build learning experiences from the first idea to the final published course: analysis, script, storyboard, visuals, voice, development and LMS delivery. Every project here, including its videos and graphics, was designed and built end-to-end by me.</p>
 <div class="cta"><a class="btn gold" href="#work">View my work →</a><a class="btn ghost" href="#contact">Get in touch</a></div>
 </div></header>
 <div class="stats"><div class="wrap"><div class="s"><b>4+</b><span>Years in digital learning</span></div><div class="s"><b>7</b><span>Featured projects</span></div><div class="s"><b>100%</b><span>Built end-to-end by me</span></div><div class="s"><b>AR · EN</b><span>Bilingual experiences</span></div></div></div>
@@ -44,4 +48,15 @@
 <section id="contact" class="contact"><div class="wrap reveal"><div class="eyebrow">Contact</div><h2 class="disp">Let's build<br>something.</h2>
 <p>Available for full-time roles and freelance projects.</p>
 <div class="cta"><a class="btn gold" href="mailto:Youstenayoussef64@gmail.com">Youstenayoussef64@gmail.com</a><a class="btn ghost" href="https://www.linkedin.com/in/youstena-youssef-2b234825a" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="tel:+201003806811">+20 100 380 6811</a></div></div></section>
-<footer><div class="wrap"><span>© 2027 Youstena Youssef</span><span>Designed and built end-to-end by Youstena Youssef</span></div></footer><script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script></body></html>
+<script>(function(){const hero=document.querySelector('.hero'),v=hero&&hero.querySelector('.bgv'),hx=document.getElementById('hx');if(!hx)return;
+const IW=1672,IH=941;function place(){const W=hero.clientWidth,H=hero.clientHeight,s=Math.max(W/IW,H/IH),dw=IW*s,dh=IH*s,ox=W-dw,oy=(H-dh)/2;hx.querySelectorAll('.hc').forEach(c=>{const b=c.dataset.box.split(',').map(Number);c.style.left=(ox+b[0]*s)+'px';c.style.top=(oy+b[1]*s)+'px';c.style.width=((b[2]-b[0])*s)+'px';c.style.height=((b[3]-b[1])*s)+'px';c.style.setProperty('--k',(s*1.25).toFixed(3));});}
+place();addEventListener('resize',place);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const q=hx.querySelector('.hc-quiz'),o=q.querySelectorAll('.ho'),qf=q.querySelector('.hf'),vd=hx.querySelector('.hc-vid'),bar=vd.querySelector('.hb i'),tm=vd.querySelector('.htime'),ch=hx.querySelector('.hc-ch'),bs=ch.querySelectorAll('.hbtns span'),cf=ch.querySelector('.hf');
+const T=14000;let t0=performance.now();
+function frame(now){const t=(now-t0)%T;
+ const vp=t<9000?t/9000:1;bar.style.width=(vp*100)+'%';vd.classList.toggle('play',t<9000);const sec=Math.floor(vp*12);tm.textContent='0:'+String(sec).padStart(2,'0')+' / 0:12';
+ o[1].classList.toggle('pick',t>2500&&t<4000);o[1].classList.toggle('good',t>=4000&&t<11500);qf.classList.toggle('on',t>=4300&&t<11500);
+ bs[1].classList.toggle('good',t>=7500&&t<13000);cf.classList.toggle('on',t>=8000&&t<13000);
+ requestAnimationFrame(frame);}
+requestAnimationFrame(frame);})();</script><footer><div class="wrap"><span>© 2027 Youstena Youssef</span><span>Designed and built end-to-end by Youstena Youssef</span></div></footer><script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script></body></html>
