@@ -19,7 +19,7 @@ nav.top ul a:hover{color:var(--ink)}
 .btn.gold:hover{background:#e8b95d}
 .btn.ghost{border:1px solid #4a443c}
 .btn.ghost:hover{border-color:var(--ink)}
-.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;padding:140px 0 90px;background:#000 url(img/hero.jpg) center right/cover no-repeat}
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;padding:140px 0 90px;background:#000 url(img/hero2.jpg) center right/cover no-repeat}
 .hero .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center right}
 .hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,7,6,.96) 0%,rgba(8,7,6,.82) 38%,rgba(8,7,6,.15) 70%,rgba(8,7,6,0) 100%),linear-gradient(0deg,var(--bg) 0%,rgba(11,10,9,0) 30%)}
 .hero .wrap{position:relative;z-index:2;width:100%}
